@@ -11,6 +11,7 @@ redis config in server:
 - Cli Executable : /usr/local/bin/redis-cli
 
 java web server:
+```
 logging:
   level: INFO
   appenders:
@@ -19,3 +20,4 @@ logging:
       threshold: ALL
       archive: true
       archivedLogFilenamePattern: var/log/event-board-%d.log
+```
