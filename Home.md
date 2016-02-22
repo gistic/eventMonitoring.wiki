@@ -1,5 +1,7 @@
 Welcome to the eventMonitoring wiki!
 
+This wiki has the basic details not included in the README
+
 # Config Details
  
 ## Redis
