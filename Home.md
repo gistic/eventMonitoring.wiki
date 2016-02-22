@@ -15,6 +15,7 @@ redis config in server(Deafult):
 Config for java web server in `configuration.yml` found in root directory of the repo
 
 ### Logging
+In production environment the following changes are made to the config mostly relevant to logging level and logging location.
 ```
 logging:
   level: INFO
