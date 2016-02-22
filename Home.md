@@ -40,7 +40,7 @@ twitter:
   user-secret: 3SrUJH57ROyLlIoTle81CP1LDtbWDlGf4ew4tocDekuil
 ```
 
-For development (NOTE: only one person can run using this key in development, if multiple users need to run the dev environment simultaneously generate new keys from twitter and replace them here):
+For development (NOTE: only one person can run using this key in development, if multiple users need to run the dev environment simultaneously generate new keys from twitter and replace them here BUT DO NOT COMMIT CHANGES IN THIS KEY!):
 
 ```
 twitter:
