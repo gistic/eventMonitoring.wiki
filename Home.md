@@ -1,6 +1,6 @@
 Welcome to the eventMonitoring wiki!
 
-config details 
+# config details 
 
 redis config in server(Deafult):
 - Port           : 6379
