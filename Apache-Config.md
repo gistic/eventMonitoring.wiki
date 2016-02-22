@@ -1,7 +1,7 @@
 The following specific Apache Config files are used:
 
 ### `/etc/apache2/sites-enabled/000-default.conf`
-
+## THIS FILE IS NEVER CHANGED! IT HAS A SYMLINK TO THE NEXT FILE MENTIONED BELOW WHICH IS EDITED BY US
 ```
 <VirtualHost *:80>
         # The ServerName directive sets the request scheme, hostname and port that
