@@ -1,6 +1,6 @@
 The following specific Apache Config files are used:
 
-# `/etc/apache2/sites-enabled/000-default.conf`
+## `/etc/apache2/sites-enabled/000-default.conf`
 
 ```
 <VirtualHost *:80>
@@ -87,7 +87,7 @@ The following specific Apache Config files are used:
 </VirtualHost>
 ```
 
-# `/etc/apache2/sites-available/000-default.conf`
+## `/etc/apache2/sites-available/000-default.conf`
 
 ```
 <VirtualHost *:80>
