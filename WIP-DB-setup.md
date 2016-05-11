@@ -46,4 +46,7 @@ CREATE TABLE "public"."user_events" (
     FOREIGN KEY ("twitter_user_id") REFERENCES "public"."user"("twitterId") ON DELETE CASCADE
 );
 
+GRANT ALL PRIVILEGES ON TABLE public.user_events TO eventyzeruser;
+GRANT ALL PRIVILEGES ON SEQUENCE public.user_events_id_seq TO eventyzeruser;
+
 ```
