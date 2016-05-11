@@ -18,5 +18,10 @@ CREATE TABLE "public"."user" (
 
 ALTER TABLE "public"."user" ADD COLUMN "active" boolean NOT NULL DEFAULT ‘FALSE’;
 
+ALTER TABLE "public"."user"
+  ADD COLUMN "firstName" text NOT NULL,
+  ADD COLUMN "lastName" text;
 
+
+GRANT ALL PRIVILEGES ON TABLE public.user TO eventyzeruser;
 ```
