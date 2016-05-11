@@ -24,4 +24,5 @@ ALTER TABLE "public"."user"
 
 
 GRANT ALL PRIVILEGES ON TABLE public.user TO eventyzeruser;
+GRANT ALL PRIVILEGES ON SEQUENCE public.user_id_seq TO eventyzeruser;
 ```
