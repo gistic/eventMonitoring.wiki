@@ -16,5 +16,7 @@ CREATE TABLE "public"."user" (
     UNIQUE ("email")
 );
 
+ALTER TABLE "public"."user" ADD COLUMN "active" boolean NOT NULL DEFAULT ‘FALSE’;
+
 
 ```
