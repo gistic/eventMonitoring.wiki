@@ -38,4 +38,12 @@ CREATE TABLE "public"."email_activation" (
 GRANT ALL PRIVILEGES ON TABLE public.email_activation TO eventyzeruser;
 GRANT ALL PRIVILEGES ON SEQUENCE public.email_activation_id_seq TO eventyzeruser;
 
+CREATE TABLE "public"."user_events" (
+    "id" serial,
+    "twitter_user_id" text NOT NULL,
+    "uuid" text NOT NULL,
+    PRIMARY KEY ("id"),
+    FOREIGN KEY ("twitter_user_id") REFERENCES "public"."user"("twitterId") ON DELETE CASCADE
+);
+
 ```
