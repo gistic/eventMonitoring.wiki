@@ -25,4 +25,17 @@ ALTER TABLE "public"."user"
 
 GRANT ALL PRIVILEGES ON TABLE public.user TO eventyzeruser;
 GRANT ALL PRIVILEGES ON SEQUENCE public.user_id_seq TO eventyzeruser;
+
+
+CREATE TABLE "public"."email_activation" (
+    "id" serial,
+    "email" text NOT NULL,
+    "code" text NOT NULL,
+    PRIMARY KEY ("id"),
+    UNIQUE ("email")
+);
+
+GRANT ALL PRIVILEGES ON TABLE public.email_activation TO eventyzeruser;
+GRANT ALL PRIVILEGES ON SEQUENCE public.email_activation_id_seq TO eventyzeruser;
+
 ```
