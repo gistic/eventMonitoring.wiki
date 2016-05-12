@@ -60,4 +60,9 @@ CREATE TABLE "public"."user_event_defaults" (
 GRANT ALL PRIVILEGES ON TABLE public.user_event_defaults TO eventyzeruser;
 GRANT ALL PRIVILEGES ON SEQUENCE public.user_event_defaults_id_seq TO eventyzeruser;
 
+ALTER TABLE "public"."user_event_defaults"
+  ADD COLUMN "screen_size" text NOT NULL,
+  ADD COLUMN "hashtags_j_array" text NOT NULL,
+  ADD COLUMN "moderated" boolean NOT NULL;
+
 ```
