@@ -49,4 +49,15 @@ CREATE TABLE "public"."user_events" (
 GRANT ALL PRIVILEGES ON TABLE public.user_events TO eventyzeruser;
 GRANT ALL PRIVILEGES ON SEQUENCE public.user_events_id_seq TO eventyzeruser;
 
+CREATE TABLE "public"."user_event_defaults" (
+    "id" serial,
+    "bg_colour" text NOT NULL,
+    "screens_j_array" text NOT NULL,
+    "screen_time_j_array" text NOT NULL,
+    PRIMARY KEY ("id")
+);
+
+GRANT ALL PRIVILEGES ON TABLE public.user_event_defaults TO eventyzeruser;
+GRANT ALL PRIVILEGES ON SEQUENCE public.user_event_defaults_id_seq TO eventyzeruser;
+
 ```
