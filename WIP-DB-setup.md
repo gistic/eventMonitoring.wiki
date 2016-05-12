@@ -65,4 +65,10 @@ ALTER TABLE "public"."user_event_defaults"
   ADD COLUMN "hashtags_j_array" text NOT NULL,
   ADD COLUMN "moderated" boolean NOT NULL;
 
+
+ALTER TABLE "public"."user_events" ADD UNIQUE ("uuid");
+
+ALTER TABLE "public"."user_event_defaults"
+  ADD COLUMN "uuid" text NOT NULL,
+  ADD FOREIGN KEY ("uuid") REFERENCES "public"."user_events"("uuid") ON DELETE CASCADE;
 ```
