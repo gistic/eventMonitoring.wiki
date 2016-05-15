@@ -71,4 +71,12 @@ ALTER TABLE "public"."user_events" ADD UNIQUE ("uuid");
 ALTER TABLE "public"."user_event_defaults"
   ADD COLUMN "uuid" text NOT NULL,
   ADD FOREIGN KEY ("uuid") REFERENCES "public"."user_events"("uuid") ON DELETE CASCADE;
+
+ALTER TABLE "public"."user_event_defaults"
+  DROP COLUMN "hashtags_j_array",
+  DROP COLUMN "uuid";
+
+ALTER TABLE "public"."user_event_defaults"
+  ADD COLUMN "twitter_id" text NOT NULL,
+  ADD FOREIGN KEY ("twitter_id") REFERENCES "public"."user"("twitterId") ON DELETE CASCADE;
 ```
