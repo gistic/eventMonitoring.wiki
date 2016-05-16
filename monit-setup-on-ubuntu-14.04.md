@@ -3,7 +3,7 @@ sudo apt-get install monit
 
 monitrc contents 
 
-'''
+```
 ###############################################################################
 ## Monit control file
 ###############################################################################
@@ -277,6 +277,6 @@ set mail-format {
    include /etc/monit/conf.d/*
 #
 
-'''
+```
 
 sudo /etc/init.d/monit restart
