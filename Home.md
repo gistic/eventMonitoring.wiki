@@ -49,3 +49,5 @@ twitter:
   user-key: 1974931724-99y199ECdu3BlIDy8oA1cYpxNRDK77PF5a6XUvx
   user-secret: rXQVL0Jinj7IiD6dmkobEuoY9ScL8U1JaVAA1XR6wS2VA
 ``` 
+The domain names needs to be updated in the config at this line
+`baseDomain: localhost:8080`
