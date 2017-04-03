@@ -51,3 +51,11 @@ twitter:
 ``` 
 The domain names needs to be updated in the config at this line
 `baseDomain: localhost:8080`
+
+and 
+```
+  applicationConnectors:
+    - type: http
+    port: 8080
+```
+to `port: 80`
