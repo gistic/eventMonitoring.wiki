@@ -1,7 +1,22 @@
 ```
-CREATE USER eventyzeruser WITH PASSWORD 'eventyzerpassword';
-/Applications/Postgres.app/Contents/Versions/9.4/bin/createdb eventyzerdb
+sudo apt-get install postgresql postgresql-contrib
+sudo -i -u postgres
+postgres@ip-172-31-8-245:~$ createuser --interactive
+Enter name of role to add: eventyzeruser
+Shall the new role be a superuser? (y/n) y
+ alter user eventyzeruser password 'eventyzerpassword';
 GRANT ALL PRIVILEGES ON DATABASE "eventyzerdb" TO eventyzeruser;
+sudo nano /etc/postgresql/9.5/main/pg_hba.conf                          (peer to md5)
+sudo service postgresql restart
+sudo cp db_setup.sql /var/lib/postgresql/
+sudo -iu postgres psql -U eventyzeruser -d eventyzerdb -a -f /var/lib/postgresql/db_setup.sql
+```
+
+
+```
+#CREATE USER eventyzeruser WITH PASSWORD 'eventyzerpassword';
+#/Applications/Postgres.app/Contents/Versions/9.4/bin/createdb eventyzerdb
+#GRANT ALL PRIVILEGES ON DATABASE "eventyzerdb" TO eventyzeruser;
 
 
 CREATE TABLE "public"."user" (
