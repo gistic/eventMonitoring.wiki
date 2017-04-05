@@ -1,6 +1,10 @@
-Welcome to the eventMonitoring wiki!
-
-This wiki has the basic details not included in the README
+install postgresql
+setup postgresql according to WIP-DB-setup.md
+make sure the user created in step 2 is accessible via atleast local connection according to postgresql config files (config file location is specific to you OS and setup) (usually this involves changing connection mode from peer to md5)
+now follow Home.md
+install and run bower install in the directory specified by Moamen (Moamen has details for this step)
+make sure redis and postrgres are started and accepting requests
+use instructions in Run-command.md to start the server
 
 # Config Details
  
