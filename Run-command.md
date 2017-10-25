@@ -1,4 +1,7 @@
 ```
+# install maven
+sudo apt-get install maven
+# compile/package code
 mvn clean
 mvn install
 ```
