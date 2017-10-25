@@ -10,4 +10,7 @@ sudo apt-get install maven
 mvn clean
 mvn install
 ```
+
+### Run server (in tmux session)
+`tmux new -s server`
 `java -Duser.timezone=GMT -jar ./target/tweet-board-1.0-SNAPSHOT.jar  server ./configuration.yml`
