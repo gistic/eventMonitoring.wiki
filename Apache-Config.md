@@ -1,3 +1,6 @@
+## Enable mod proxy
+`sudo a2enmod proxy`
+
 The following specific Apache Config files are used:
 
 ### `/etc/apache2/sites-enabled/000-default.conf`
