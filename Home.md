@@ -11,6 +11,9 @@ use instructions in Run-command.md to start the server
 ## Redis
 ### install redis on ubuntu
 `sudo apt-get update && sudo apt-get install redis-server`
+### to clear redis (should not be necessary)
+`redis-cli`
+`flushall`
 
 ### run redis (in tmux)
 ```
