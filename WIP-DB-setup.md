@@ -18,7 +18,9 @@ sudo -iu postgres psql -U eventyzeruser -d eventyzerdb -a -f /var/lib/postgresql
 #CREATE USER eventyzeruser WITH PASSWORD 'eventyzerpassword';
 #/Applications/Postgres.app/Contents/Versions/9.4/bin/createdb eventyzerdb
 #GRANT ALL PRIVILEGES ON DATABASE "eventyzerdb" TO eventyzeruser;
-
+sudo -i -u postgres
+psql
+\c eventyzerdb eventyzeruser # use password eventyzerpassword
 
 CREATE TABLE "public"."user" (
     "id" serial,
@@ -95,4 +97,6 @@ ALTER TABLE "public"."user_event_defaults"
 ALTER TABLE "public"."user_event_defaults"
   ADD COLUMN "twitter_id" text NOT NULL,
   ADD FOREIGN KEY ("twitter_id") REFERENCES "public"."user"("twitterId") ON DELETE CASCADE;
+
+\q # quit psql
 ```
