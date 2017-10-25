@@ -9,6 +9,16 @@ use instructions in Run-command.md to start the server
 # Config Details
  
 ## Redis
+### install redis on ubuntu
+`sudo apt-get update && sudo apt-get install redis-server`
+
+### run redis (in tmux)
+```
+tmux new -s redis-server # create session
+redis-server
+# detach from session with control b then d
+```
+
 redis config in server(Deafult):
 - Port           : 6379
 - Config file    : /etc/redis/6379.conf 
