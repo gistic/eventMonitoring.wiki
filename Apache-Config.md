@@ -1,5 +1,9 @@
-## Enable mod proxy
+## Enable mod proxy because of Apache seems to change components support
 `sudo a2enmod proxy`
+`sudo a2enmod proxy_http` 
+
+#then restart Apache
+`sudo systemctl restart apache2`
 
 The following specific Apache Config files are used:
 
