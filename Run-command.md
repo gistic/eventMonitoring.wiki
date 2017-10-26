@@ -13,7 +13,7 @@ mvn install
 
 ### Run server session Terminal Screen (in tmux session)
 `tmux new -s server`
-## Else if already exists and detached
+# Else if already exists and detached
 `tmux a -t server`
 
 # Then To Run Jar file through the screen.
