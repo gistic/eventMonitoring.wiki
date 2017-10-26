@@ -1,4 +1,9 @@
-## Enable mod proxy because of Apache seems to change components support
+# Apache Installation \
+Ref: https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-16-04
+`sudo apt-get update`
+`sudo apt-get install apache2`
+
+## Enable Module of proxy
 `sudo a2enmod proxy`
 `sudo a2enmod proxy_http` 
 
