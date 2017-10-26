@@ -11,10 +11,10 @@ mvn clean
 mvn install
 ```
 
-### Run server session Terminal Screen (in tmux session)
+## Run server session Terminal Screen (in tmux session)
 `tmux new -s server`
-# Else if already exists and detached
+#### Else if already exists and detached
 `tmux a -t server`
 
-# Then To Run Jar file through the screen.
+## Then To Run Jar file through the screen.
 `java -Duser.timezone=GMT -jar ./target/tweet-board-1.0-SNAPSHOT.jar  server ./configuration.yml`
